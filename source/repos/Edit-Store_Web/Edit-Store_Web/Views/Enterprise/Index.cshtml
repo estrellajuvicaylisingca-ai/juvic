@@ -1,0 +1,70 @@
+﻿@model Edit_Store_Web.Models.EnterpriseViewModel
+
+@{
+    ViewData["Title"] = "Enterprise Dashboard";
+}
+
+<div class="enterprise-container">
+
+    <!-- HEADER -->
+    <div class="enterprise-header">
+        <div class="profile-icon"></div>
+        <h2>Enterprise Name</h2>
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <div class="enterprise-body">
+
+        <!-- LEFT SIDE (AD PANEL) -->
+        <div class="ad-section">
+            <div class="ad-box">
+                <svg class="ad-icon-svg" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                    <!-- Frame -->
+                    <rect x="15" y="20" width="70" height="60" fill="none" stroke="black" stroke-width="4" rx="5" />
+                    <!-- Inner frame line -->
+                    <rect x="18" y="23" width="64" height="54" fill="none" stroke="black" stroke-width="2" rx="3" />
+                    <!-- Circle (representing image) -->
+                    <circle cx="35" cy="38" r="8" fill="black" />
+                    <!-- Mountain/triangle -->
+                    <polygon points="55,55 70,35 85,55" fill="black" />
+                    <!-- Plus sign -->
+                    <line x1="75" y1="15" x2="75" y2="30" stroke="black" stroke-width="3" stroke-linecap="round" />
+                    <line x1="67" y1="22" x2="83" y2="22" stroke="black" stroke-width="3" stroke-linecap="round" />
+                </svg>
+                <p>Ad</p>
+            </div>
+        </div>
+
+        <!-- RIGHT SIDE (PRODUCTS) -->
+        <div class="products-section">
+            <h3 class="products-title">Products</h3>
+
+            <div class="products-grid">
+
+                @foreach (var product in Model.Products)
+                {
+                    <div class="product-card">
+                        <div class="product-top">
+                            <span class="heart">♥</span>
+                        </div>
+
+                        <div class="product-body">
+                            <small class="store-name">STORE NAME</small>
+                            <h5 class="product-name">@product.ProductName</h5>
+                            <p class="product-desc">
+                                @product.Description
+                            </p>
+
+                            <div class="product-footer">
+                                <span class="price">₱@product.Price</span>
+                                <button class="add-btn" title="Add to cart">+</button>
+                            </div>
+                        </div>
+                    </div>
+                }
+
+            </div>
+        </div>
+
+    </div>
+</div>

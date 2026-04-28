@@ -1,0 +1,367 @@
+﻿body {
+    background: linear-gradient(135deg, #a8956f 0%, #f4cf3b%, #1e3a8a 100%);
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+}
+
+.enterprise-container {
+    padding: 30px;
+    min-height: calc(100vh - 90px);
+}
+
+/* HEADER */
+.enterprise-header {
+    display: flex;
+    align-items: center;
+    background: #f4cf3b;
+    padding: 20px;
+    border-radius: 0 0 20px 20px;
+    position: relative;
+    top: -30px;
+    width: 100vw; /* full screen width */
+    margin-left: calc(-50vw + 50%); /* center + stretch trick */
+}
+
+.profile-icon {
+    width: 60px;
+    height: 60px;
+    background: #ccc;
+    border-radius: 50%;
+    margin-right: 15px;
+}
+
+.enterprise-name {
+    margin: 0;
+    font-size: 32px;
+    font-weight: 600;
+}
+
+/* BODY */
+.enterprise-body {
+    display: flex;
+    gap: 30px;
+}
+
+/* AD SECTION */
+.ad-section {
+    width: 30%;
+    flex-shrink: 0;
+}
+
+.ad-box {
+    background: linear-gradient(135deg, #b8b8b8 0%, #a0a0a0 100%);
+    height: 350px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+}
+
+.ad-box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.4);
+}
+
+.ad-icon {
+    color: black;
+    font-weight: bold;
+    margin-bottom: 10px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 48px;
+}
+
+.ad-icon i {
+    color: black;
+    font-size: 64px;
+    font-weight: bold;
+}
+
+.ad-icon .plus-icon {
+    position: absolute;
+    right: -5px;
+    bottom: 0;
+    background: transparent;
+    color: black;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 32px;
+    font-weight: bold;
+    line-height: 1;
+}
+
+.ad-icon-svg {
+    width: 120px;
+    height: 120px;
+    margin-bottom: 15px;
+}
+
+.ad-box p {
+    margin: 10px 0 0 0;
+    color: black;
+    font-weight: 600;
+    font-size: 24px;
+}
+
+/* PRODUCTS */
+.products-section {
+    width: 70%;
+}
+
+.products-title {
+    color: white;
+    margin-bottom: 20px;
+    font-size: 28px;
+    font-weight: 600;
+}
+
+/* GRID */
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+/* CARD */
+.product-card {
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    background: white;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 45px rgba(0, 0, 0, 0.4);
+}
+
+/* TOP */
+.product-top {
+    background: linear-gradient(135deg, #d4dfe8 0%, #c5d5e5 100%);
+    height: 90px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.heart {
+    font-size: 28px;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+    display: inline-block;
+    color: #1e3a8a;
+}
+
+.heart:hover {
+    transform: scale(1.2);
+}
+
+/* BODY */
+.product-body {
+    padding: 15px;
+}
+
+.store-name {
+    color: #ff8c00;
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.product-name {
+    margin: 5px 0 3px 0;
+    font-size: 16px;
+    font-weight: 600;
+    color: #333;
+}
+
+.product-desc {
+    font-size: 12px;
+    color: #666;
+    margin: 5px 0 10px 0;
+    line-height: 1.4;
+}
+
+/* FOOTER */
+.product-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 10px;
+    padding-top: 10px;
+    border-top: 1px solid #f0f0f0;
+}
+
+.price {
+    font-weight: 700;
+    font-size: 16px;
+    color: #333;
+}
+
+.add-btn {
+    background: #f7d046;
+    border: none;
+    border-radius: 50%;
+    width: 35px;
+    height: 35px;
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: bold;
+    color: #333;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.add-btn:hover {
+    background: #f4c430;
+    transform: scale(1.1);
+}
+
+/* RESPONSIVE */
+@media (max-width: 1024px) {
+    .enterprise-container {
+        padding: 20px;
+    }
+
+    .enterprise-header {
+        padding: 15px 20px;
+        border-radius: 15px;
+        margin-bottom: 20px;
+    }
+
+    .profile-icon {
+        width: 60px;
+        height: 60px;
+        margin-right: 15px;
+    }
+
+    .enterprise-name {
+        font-size: 24px;
+    }
+
+    .products-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    .ad-box {
+        height: 300px;
+        font-size: 48px;
+    }
+
+    .ad-box p {
+        font-size: 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    .enterprise-body {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .ad-section {
+        width: 100%;
+    }
+
+    .products-section {
+        width: 100%;
+    }
+
+    .products-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .products-title {
+        font-size: 22px;
+    }
+
+    .profile-icon {
+        width: 50px;
+        height: 50px;
+    }
+
+    .enterprise-name {
+        font-size: 20px;
+    }
+
+    .ad-box {
+        height: 250px;
+    }
+
+    .product-card {
+        border-radius: 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    .enterprise-container {
+        padding: 15px;
+    }
+
+    .enterprise-header {
+        padding: 10px 15px;
+        border-radius: 10px;
+        margin-bottom: 15px;
+    }
+
+    .profile-icon {
+        width: 45px;
+        height: 45px;
+        margin-right: 10px;
+    }
+
+    .enterprise-name {
+        font-size: 18px;
+    }
+
+    .products-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .products-title {
+        font-size: 20px;
+    }
+
+    .product-top {
+        height: 70px;
+    }
+
+    .product-body {
+        padding: 12px;
+    }
+
+    .add-btn {
+        width: 30px;
+        height: 30px;
+        font-size: 16px;
+    }
+
+    .ad-box {
+        height: 200px;
+        font-size: 40px;
+    }
+
+    .ad-box p {
+        font-size: 18px;
+    }
+}

@@ -1,0 +1,215 @@
+﻿﻿@font-face {
+    font-family: 'Proxima';
+    src: url('/Content/fonts/Proxima Nova Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Proxima';
+    src: url('/Content/fonts/Proxima Nova Semibold.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Proxima', 'Segoe UI', Roboto, sans-serif;
+    background: linear-gradient(to bottom, #f9e547, #2a2a7f);
+}
+
+.navbar {
+    position: sticky;
+    top: 0;
+    height: 90px;
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: center;
+    justify-content: center;
+    padding: 0 40px;
+    background: #ffffff;
+    gap: 20px;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    overflow-x: auto;
+    overflow-y: hidden;
+    scrollbar-width: thin;
+    position: relative;
+}
+
+.logo {
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    height: 90px;
+    position: absolute;
+    left: 40px;
+}
+
+.logo img {
+    max-height: 80px;
+    width: auto;
+    display: block;
+    object-fit: contain;
+}
+
+.divider {
+    flex-shrink: 0;
+    width: 5px;
+    height: 60px;
+    background: #f4c430;
+    margin: 0 30px 0 0;
+    border-radius: 2px;
+    position: absolute;
+    left: 240px;
+}
+
+.nav-links {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 40px;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #111fa2;
+    font-weight: 700;
+    font-size: 14px;
+    white-space: nowrap;
+    transition: color 0.3s ease;
+    letter-spacing: 0.5px;
+}
+
+.nav-links a:hover {
+    color: #f7d046;
+}
+
+.right-icons {
+    margin-left: 0;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    position: absolute;
+    right: 40px;
+}
+
+.cart-icon {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+
+.cart-icon img {
+    height: 35px;
+    width: auto;
+    transition: transform 0.3s ease;
+}
+
+.cart-icon img:hover {
+    transform: scale(1.1);
+}
+
+.account-icon {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+
+.account-icon img {
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #111fa2 0%, #0066ff 100%);
+    padding: 2px;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.account-icon img:hover {
+    transform: scale(1.1);
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        padding: 0 20px;
+        gap: 15px;
+    }
+
+    .nav-links {
+        gap: 20px;
+    }
+
+    .divider {
+        margin: 0 15px;
+        height: 40px;
+    }
+
+    .logo img {
+        width: 150px;
+    }
+
+    .right-icons {
+        gap: 10px;
+    }
+
+    .cart-icon img {
+        height: 28px;
+    }
+
+    .account-icon img {
+        height: 35px;
+        width: 35px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 480px) {
+    .navbar {
+        height: auto;
+        padding: 10px 15px;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .logo img {
+        width: 120px;
+        height: auto;
+    }
+
+    .divider {
+        display: none;
+    }
+
+    .nav-links {
+        order: 3;
+        width: 100%;
+        gap: 15px;
+        justify-content: center;
+        margin-top: 10px;
+    }
+
+    .nav-links a {
+        font-size: 11px;
+    }
+
+    .right-icons {
+        gap: 8px;
+    }
+
+    .cart-icon img {
+        height: 24px;
+    }
+
+    .account-icon img {
+        height: 30px;
+        width: 30px;
+    }
+}
